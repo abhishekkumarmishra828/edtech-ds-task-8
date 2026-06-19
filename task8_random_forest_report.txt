@@ -1,0 +1,64 @@
+Edutech Solution Data Science Internship - Task 8
+==========================================================
+
+Task: Random Forest using Breast Cancer Dataset
+
+1. Dataset Shape
+Rows: 60
+Columns: 10
+
+2. Features And Target
+Features: radius_mean, texture_mean, perimeter_mean, area_mean, smoothness_mean, compactness_mean, concavity_mean
+Target: diagnosis_binary where benign = 0 and malignant = 1
+
+3. Missing Values
+patient_id          0
+radius_mean         0
+texture_mean        0
+perimeter_mean      0
+area_mean           0
+smoothness_mean     0
+compactness_mean    0
+concavity_mean      0
+diagnosis           0
+diagnosis_binary    0
+
+4. Class Distribution
+diagnosis
+B    30
+M    30
+
+5. Ensemble Model
+Random Forest trees: 25
+Each tree used bootstrap samples.
+Features considered per split: 2
+
+6. Random Forest vs Decision Tree
+        model  accuracy  precision  recall  f1_score
+Decision Tree       1.0        1.0     1.0       1.0
+Random Forest       1.0        1.0     1.0       1.0
+
+7. Feature Importance
+         feature  importance
+compactness_mean    0.240068
+  concavity_mean    0.195595
+       area_mean    0.160187
+     radius_mean    0.121096
+ smoothness_mean    0.120601
+  perimeter_mean    0.081227
+    texture_mean    0.081227
+
+8. Interpretation
+- Random Forest combines many decision trees using bagging.
+- Each tree sees a bootstrap sample, which reduces variance.
+- At each split, only a subset of features is considered, making trees less correlated.
+- Feature importance shows which measurements helped most in classification.
+
+9. Output Files
+outputs/ensemble_model_summary.json
+outputs/accuracy_comparison_report.csv
+outputs/accuracy_comparison_report.txt
+outputs/feature_importance.csv
+outputs/feature_importance.svg
+outputs/random_forest_predictions.csv
+outputs/task8_random_forest_report.txt

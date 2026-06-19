@@ -1,0 +1,13 @@
+patient_id,diagnosis,radius_mean,texture_mean,perimeter_mean,area_mean,smoothness_mean,compactness_mean,concavity_mean,actual_class,random_forest_predicted_class,malignant_vote_probability,correct_prediction
+1,B,11.2,15.1,72.4,385,0.083,0.05,0.02,benign,benign,0.0,True
+6,B,12.4,16.6,80.0,470,0.087,0.064,0.03,benign,benign,0.0,True
+37,M,16.5,20.2,109.0,830,0.1,0.138,0.155,malignant,malignant,1.0,True
+46,M,16.7,20.4,110.6,850,0.1,0.14,0.16,malignant,malignant,1.0,True
+14,B,10.7,14.5,67.8,355,0.08,0.044,0.017,benign,benign,0.0,True
+55,M,20.2,24.6,136.2,1305,0.117,0.215,0.295,malignant,malignant,1.0,True
+34,M,19.0,23.1,128.4,1150,0.112,0.19,0.25,malignant,malignant,1.0,True
+49,M,20.0,24.2,133.5,1260,0.115,0.205,0.278,malignant,malignant,1.0,True
+13,B,12.9,17.1,83.7,510,0.09,0.071,0.036,benign,benign,0.0,True
+58,M,14.8,18.9,96.0,675,0.096,0.11,0.098,malignant,malignant,0.92,True
+47,M,18.9,23.0,126.7,1125,0.112,0.188,0.248,malignant,malignant,1.0,True
+51,M,16.6,20.3,109.8,842,0.1,0.139,0.158,malignant,malignant,1.0,True

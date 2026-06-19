@@ -1,0 +1,766 @@
+{
+  "algorithm": "Manual Random Forest",
+  "dataset": "Breast Cancer",
+  "features": [
+    "radius_mean",
+    "texture_mean",
+    "perimeter_mean",
+    "area_mean",
+    "smoothness_mean",
+    "compactness_mean",
+    "concavity_mean"
+  ],
+  "target": "diagnosis_binary",
+  "train_rows": 48,
+  "test_rows": 12,
+  "n_trees": 25,
+  "max_depth": 4,
+  "max_features_per_split": 2,
+  "feature_scaling": {
+    "mean": {
+      "radius_mean": 14.816666666666668,
+      "texture_mean": 18.979166666666668,
+      "perimeter_mean": 97.21666666666665,
+      "area_mean": 706.8333333333334,
+      "smoothness_mean": 0.09595833333333333,
+      "compactness_mean": 0.10975000000000001,
+      "concavity_mean": 0.1084375
+    },
+    "std": {
+      "radius_mean": 2.998842369241097,
+      "texture_mean": 3.00970363528076,
+      "perimeter_mean": 21.365347073135872,
+      "area_mean": 290.78151400817916,
+      "smoothness_mean": 0.011062244975089319,
+      "compactness_mean": 0.05413813351049332,
+      "concavity_mean": 0.09259655011797145
+    }
+  },
+  "decision_tree_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "true_positive": 8,
+    "true_negative": 4,
+    "false_positive": 0,
+    "false_negative": 0
+  },
+  "random_forest_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "true_positive": 8,
+    "true_negative": 4,
+    "false_positive": 0,
+    "false_negative": 0
+  },
+  "feature_importance": [
+    {
+      "feature": "compactness_mean",
+      "importance": 0.240067927282956
+    },
+    {
+      "feature": "concavity_mean",
+      "importance": 0.19559523419102295
+    },
+    {
+      "feature": "area_mean",
+      "importance": 0.1601869631893582
+    },
+    {
+      "feature": "radius_mean",
+      "importance": 0.12109622482442627
+    },
+    {
+      "feature": "smoothness_mean",
+      "importance": 0.1206005410100039
+    },
+    {
+      "feature": "perimeter_mean",
+      "importance": 0.0812265547511163
+    },
+    {
+      "feature": "texture_mean",
+      "importance": 0.0812265547511163
+    }
+  ],
+  "trees": [
+    {
+      "samples": 48,
+      "gini": 0.5,
+      "benign_count": 24,
+      "malignant_count": 24,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "smoothness_mean",
+      "threshold": -0.177,
+      "information_gain": 0.5,
+      "left": {
+        "samples": 24,
+        "gini": 0.0,
+        "benign_count": 24,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 24,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 24,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4861,
+      "benign_count": 28,
+      "malignant_count": 20,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "compactness_mean",
+      "threshold": -0.1339,
+      "information_gain": 0.486111,
+      "left": {
+        "samples": 28,
+        "gini": 0.0,
+        "benign_count": 28,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 20,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 20,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4861,
+      "benign_count": 28,
+      "malignant_count": 20,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "compactness_mean",
+      "threshold": -0.1801,
+      "information_gain": 0.486111,
+      "left": {
+        "samples": 28,
+        "gini": 0.0,
+        "benign_count": 28,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 20,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 20,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4861,
+      "benign_count": 28,
+      "malignant_count": 20,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "compactness_mean",
+      "threshold": -0.0877,
+      "information_gain": 0.486111,
+      "left": {
+        "samples": 28,
+        "gini": 0.0,
+        "benign_count": 28,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 20,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 20,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4991,
+      "benign_count": 25,
+      "malignant_count": 23,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "texture_mean",
+      "threshold": -0.0761,
+      "information_gain": 0.499132,
+      "left": {
+        "samples": 25,
+        "gini": 0.0,
+        "benign_count": 25,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 23,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 23,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4991,
+      "benign_count": 25,
+      "malignant_count": 23,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "area_mean",
+      "threshold": -0.1955,
+      "information_gain": 0.499132,
+      "left": {
+        "samples": 25,
+        "gini": 0.0,
+        "benign_count": 25,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 23,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 23,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4965,
+      "benign_count": 26,
+      "malignant_count": 22,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "concavity_mean",
+      "threshold": -0.3071,
+      "information_gain": 0.496528,
+      "left": {
+        "samples": 26,
+        "gini": 0.0,
+        "benign_count": 26,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 22,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 22,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4297,
+      "benign_count": 33,
+      "malignant_count": 15,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "concavity_mean",
+      "threshold": -0.3071,
+      "information_gain": 0.429688,
+      "left": {
+        "samples": 33,
+        "gini": 0.0,
+        "benign_count": 33,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 15,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 15,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4991,
+      "benign_count": 25,
+      "malignant_count": 23,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "radius_mean",
+      "threshold": -0.0723,
+      "information_gain": 0.499132,
+      "left": {
+        "samples": 25,
+        "gini": 0.0,
+        "benign_count": 25,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 23,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 23,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4861,
+      "benign_count": 28,
+      "malignant_count": 20,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "concavity_mean",
+      "threshold": -0.3557,
+      "information_gain": 0.486111,
+      "left": {
+        "samples": 28,
+        "gini": 0.0,
+        "benign_count": 28,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 20,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 20,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4861,
+      "benign_count": 28,
+      "malignant_count": 20,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "smoothness_mean",
+      "threshold": 0.0038,
+      "information_gain": 0.486111,
+      "left": {
+        "samples": 28,
+        "gini": 0.0,
+        "benign_count": 28,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 20,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 20,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4991,
+      "benign_count": 25,
+      "malignant_count": 23,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "concavity_mean",
+      "threshold": -0.3071,
+      "information_gain": 0.499132,
+      "left": {
+        "samples": 25,
+        "gini": 0.0,
+        "benign_count": 25,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 23,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 23,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4991,
+      "benign_count": 25,
+      "malignant_count": 23,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "compactness_mean",
+      "threshold": -0.1339,
+      "information_gain": 0.499132,
+      "left": {
+        "samples": 25,
+        "gini": 0.0,
+        "benign_count": 25,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 23,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 23,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4991,
+      "benign_count": 25,
+      "malignant_count": 23,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "area_mean",
+      "threshold": -0.1611,
+      "information_gain": 0.499132,
+      "left": {
+        "samples": 25,
+        "gini": 0.0,
+        "benign_count": 25,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 23,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 23,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4861,
+      "benign_count": 28,
+      "malignant_count": 20,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "concavity_mean",
+      "threshold": -0.3071,
+      "information_gain": 0.486111,
+      "left": {
+        "samples": 28,
+        "gini": 0.0,
+        "benign_count": 28,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 20,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 20,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4965,
+      "benign_count": 26,
+      "malignant_count": 22,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "texture_mean",
+      "threshold": -0.0429,
+      "information_gain": 0.496528,
+      "left": {
+        "samples": 26,
+        "gini": 0.0,
+        "benign_count": 26,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 22,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 22,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4991,
+      "benign_count": 23,
+      "malignant_count": 25,
+      "predicted_class": 1,
+      "type": "decision",
+      "feature": "compactness_mean",
+      "threshold": -0.2632,
+      "information_gain": 0.499132,
+      "left": {
+        "samples": 23,
+        "gini": 0.0,
+        "benign_count": 23,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 25,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 25,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4965,
+      "benign_count": 22,
+      "malignant_count": 26,
+      "predicted_class": 1,
+      "type": "decision",
+      "feature": "perimeter_mean",
+      "threshold": -0.1225,
+      "information_gain": 0.496528,
+      "left": {
+        "samples": 22,
+        "gini": 0.0,
+        "benign_count": 22,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 26,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 26,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4688,
+      "benign_count": 30,
+      "malignant_count": 18,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "area_mean",
+      "threshold": -0.1955,
+      "information_gain": 0.46875,
+      "left": {
+        "samples": 30,
+        "gini": 0.0,
+        "benign_count": 30,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 18,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 18,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4861,
+      "benign_count": 28,
+      "malignant_count": 20,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "radius_mean",
+      "threshold": -0.0889,
+      "information_gain": 0.486111,
+      "left": {
+        "samples": 28,
+        "gini": 0.0,
+        "benign_count": 28,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 20,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 20,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4991,
+      "benign_count": 23,
+      "malignant_count": 25,
+      "predicted_class": 1,
+      "type": "decision",
+      "feature": "perimeter_mean",
+      "threshold": -0.1389,
+      "information_gain": 0.499132,
+      "left": {
+        "samples": 23,
+        "gini": 0.0,
+        "benign_count": 23,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 25,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 25,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4991,
+      "benign_count": 23,
+      "malignant_count": 25,
+      "predicted_class": 1,
+      "type": "decision",
+      "feature": "radius_mean",
+      "threshold": -0.0556,
+      "information_gain": 0.499132,
+      "left": {
+        "samples": 23,
+        "gini": 0.0,
+        "benign_count": 23,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 25,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 25,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4922,
+      "benign_count": 21,
+      "malignant_count": 27,
+      "predicted_class": 1,
+      "type": "decision",
+      "feature": "smoothness_mean",
+      "threshold": 0.049,
+      "information_gain": 0.492188,
+      "left": {
+        "samples": 21,
+        "gini": 0.0,
+        "benign_count": 21,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 27,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 27,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4965,
+      "benign_count": 26,
+      "malignant_count": 22,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "area_mean",
+      "threshold": -0.2384,
+      "information_gain": 0.496528,
+      "left": {
+        "samples": 26,
+        "gini": 0.0,
+        "benign_count": 26,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 22,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 22,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    },
+    {
+      "samples": 48,
+      "gini": 0.4861,
+      "benign_count": 28,
+      "malignant_count": 20,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "compactness_mean",
+      "threshold": -0.1339,
+      "information_gain": 0.486111,
+      "left": {
+        "samples": 28,
+        "gini": 0.0,
+        "benign_count": 28,
+        "malignant_count": 0,
+        "predicted_class": 0,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 20,
+        "gini": 0.0,
+        "benign_count": 0,
+        "malignant_count": 20,
+        "predicted_class": 1,
+        "type": "leaf"
+      }
+    }
+  ]
+}

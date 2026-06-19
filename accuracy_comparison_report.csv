@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1_score,true_positive,true_negative,false_positive,false_negative
+Decision Tree,1.0,1.0,1.0,1.0,8,4,0,0
+Random Forest,1.0,1.0,1.0,1.0,8,4,0,0
